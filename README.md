@@ -1,6 +1,6 @@
 # Bryan Hazelton
 
-**PharmD | Georgia Tech OMSCS | AI & Machine Learning**
+**PharmD | Georgia Tech M.S. Computer Science | AI & Machine Learning**
 
 ## About Me
 
