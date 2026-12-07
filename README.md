@@ -4,14 +4,11 @@
 
 ## About Me
 
-I am a Doctor of Pharmacy and independent pharmacy owner
-with approximately 20 years of professional experience,
-currently pursuing a Master of Science in Computer Science
-at the Georgia Institute of Technology.
+I am a Doctor of Pharmacy and independent pharmacy owner with approximately 20 years of professional experience, currently pursuing a Master of Science in Computer Science at the Georgia Institute of Technology.
 
-My goal is to combine my healthcare and pharmaceutical
-expertise with artificial intelligence and machine learning
-to solve complex real-world problems.
+My academic background spans biochemistry, pharmaceutical science, and computer science, with a growing focus on artificial intelligence and machine learning.
+
+I am particularly interested in applying computational methods to drug discovery, molecular modeling, healthcare, and complex scientific problems. My technical interests also include reinforcement learning, deep learning, and ML systems engineering.
 
 ## Education
 
