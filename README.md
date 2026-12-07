@@ -1,6 +1,63 @@
 # Bryan Hazelton
 
-PharmD | Georgia Tech OMSCS | AI & Machine Learning
+**PharmD | Georgia Tech OMSCS | AI & Machine Learning**
+
+## About Me
+
+I am a Doctor of Pharmacy and independent pharmacy owner
+with approximately 20 years of professional experience,
+currently pursuing a Master of Science in Computer Science
+at the Georgia Institute of Technology.
+
+My goal is to combine my healthcare and pharmaceutical
+expertise with artificial intelligence and machine learning
+to solve complex real-world problems.
+
+## Education
+
+- Georgia Institute of Technology
+  - M.S. Computer Science (in progress)
+  - Machine Learning focus
+- Doctor of Pharmacy (PharmD)
+
+## Technical Interests
+
+- Machine Learning
+- Deep Learning
+- Reinforcement Learning
+- AI-Driven Drug Discovery
+- Computational Chemistry
+- ML Systems and Infrastructure
+- Quantitative Finance
+
+## Technical Skills
+
+- Languages: Python, Java, C++, C
+- Scientific Computing: NumPy, Pandas, SciPy
+- Data Visualization: Matplotlib
+- Development Tools: Git, GitHub, VS Code, PyCharm
+- Environment: Linux, WSL2, Jupyter Notebook
+
+## Graduate Coursework
+
+- CS 7646: Machine Learning for Trading
+- CS 6601: Artificial Intelligence (upcoming)
+
+## Current Focus
+
+- Statistical learning and machine learning algorithms
+- Artificial intelligence and probabilistic reasoning
+- Independent quantitative trading research
+- Mathematical foundations of machine learning
+- Exploring computational drug discovery research
+
+## Professional Goals
+
+To develop expertise in artificial intelligence and
+machine learning, with particular interests in their
+application to pharmaceutical research, healthcare,
+and intelligent computational systems.
+
 
 <!---
 bryhazelton/bryhazelton is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
