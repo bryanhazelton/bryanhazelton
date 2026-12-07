@@ -30,6 +30,13 @@ Doctor of Pharmacy (PharmD)
 
 <br clear="left"/>
 
+<img src="./uga.png" width="75" align="left" alt="University of Georgia">
+
+**University of Georgia**  
+Bachelor of Science in Biochemistry
+
+<br clear="left"/>
+
 
 ## Technical Interests
 
