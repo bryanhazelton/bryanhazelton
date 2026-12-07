@@ -15,10 +15,16 @@ to solve complex real-world problems.
 
 ## Education
 
-- Georgia Institute of Technology
-  - M.S. Computer Science (in progress)
-  - Machine Learning focus
-- Doctor of Pharmacy (PharmD)
+<img src="./georgia-tech.png" width="75" align="left" alt="Georgia Tech">
+
+**Georgia Institute of Technology**  
+M.S. Computer Science (in progress)  
+Machine Learning focus
+
+<br clear="left"/>
+
+**Doctor of Pharmacy (PharmD)**
+
 
 ## Technical Interests
 
