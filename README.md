@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @bryhazelton
-- 👀 I’m interested in ...Machine Learning and Computing Systems
+- 👋 Hi, I’m @Bryan Hazelton
+- 👀 PharmD | Georgia Tech OMSCS | AI & Machine Learning
 - 🌱 I’m currently learning ...Java, SQL, C++, Python
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...bryanhazelton66@gmail.com
