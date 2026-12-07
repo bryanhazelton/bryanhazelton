@@ -15,7 +15,7 @@ to solve complex real-world problems.
 
 ## Education
 
-<img src="./GTLogo_Extended_GoldWhite.png" width="120" align="left" alt="Georgia Tech">
+<img src="./georgia-tech.png" width="75" align="left" alt="Georgia Tech">
 
 **Georgia Institute of Technology**  
 M.S. Computer Science (in progress)  
