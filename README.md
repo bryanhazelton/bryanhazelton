@@ -48,7 +48,7 @@ Bachelor of Science in Biochemistry
 ## Technical Skills
 
 - Languages: Python, Java, C++, C
-- Scientific Computing: NumPy, Pandas, SciPy
+- Scientific Computing: NumPy, Pandas, SciPy, SciKit-Learn
 - Data Visualization: Matplotlib
 - Development Tools: Git, GitHub, VS Code, PyCharm
 - Environment: Linux, WSL2, Jupyter Notebook
