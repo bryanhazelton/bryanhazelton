@@ -73,6 +73,8 @@ machine learning, with particular interests in their
 application to pharmaceutical research, healthcare,
 and intelligent computational systems.
 
+Connect with me on [LinkedIn](www.linkedin.com/in/bryan-hazelton-b988b326).
+
 
 <!---
 bryhazelton/bryhazelton is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
