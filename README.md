@@ -73,7 +73,7 @@ machine learning, with particular interests in their
 application to pharmaceutical research, healthcare,
 and intelligent computational systems.
 
-Connect with me on [LinkedIn](www.linkedin.com/in/bryan-hazelton-b988b326).
+Connect with me on [LinkedIn](http://www.linkedin.com/in/bryan-hazelton-b988b326).
 
 
 <!---
